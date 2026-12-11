@@ -1,38 +1,20 @@
 [
   {
     "source": "HUGGING FACE",
-    "date": "04 DEC 2026",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "date": "11 DEC 2026",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
     "summary": ""
   },
   {
     "source": "HUGGING FACE",
-    "date": "04 DEC 2026",
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "date": "11 DEC 2026",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
     "summary": ""
   },
   {
     "source": "HUGGING FACE",
-    "date": "04 DEC 2026",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "date": "11 DEC 2026",
+    "title": "The Open Data Behind Nemotron Models",
     "summary": ""
-  },
-  {
-    "source": "GOOGLE DEEPMIND",
-    "date": "04 DEC 2026",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "summary": ""
-  },
-  {
-    "source": "GOOGLE DEEPMIND",
-    "date": "04 DEC 2026",
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
-  },
-  {
-    "source": "GOOGLE DEEPMIND",
-    "date": "04 DEC 2026",
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
   }
 ]
