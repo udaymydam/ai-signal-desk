@@ -1,20 +1,38 @@
 [
   {
     "source": "HUGGING FACE",
-    "date": "11 DEC 2026",
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "date": "18 DEC 2026",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "summary": ""
   },
   {
     "source": "HUGGING FACE",
-    "date": "11 DEC 2026",
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "date": "18 DEC 2026",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "summary": ""
   },
   {
     "source": "HUGGING FACE",
-    "date": "11 DEC 2026",
-    "title": "The Open Data Behind Nemotron Models",
+    "date": "18 DEC 2026",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "summary": ""
+  },
+  {
+    "source": "GOOGLE DEEPMIND",
+    "date": "18 DEC 2026",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "summary": ""
+  },
+  {
+    "source": "GOOGLE DEEPMIND",
+    "date": "18 DEC 2026",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": ""
+  },
+  {
+    "source": "GOOGLE DEEPMIND",
+    "date": "18 DEC 2026",
+    "title": "Lyria 4: Evolving music generation into co-production",
     "summary": ""
   }
 ]
