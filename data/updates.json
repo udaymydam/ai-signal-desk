@@ -1,38 +1,20 @@
 [
   {
     "source": "HUGGING FACE",
-    "date": "25 DEC 2026",
+    "date": "01 JAN 2027",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "summary": ""
+  },
+  {
+    "source": "HUGGING FACE",
+    "date": "01 JAN 2027",
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "summary": ""
   },
   {
     "source": "HUGGING FACE",
-    "date": "25 DEC 2026",
+    "date": "01 JAN 2027",
     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "summary": ""
-  },
-  {
-    "source": "HUGGING FACE",
-    "date": "25 DEC 2026",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "summary": ""
-  },
-  {
-    "source": "GOOGLE DEEPMIND",
-    "date": "25 DEC 2026",
-    "title": "Bringing real-time security oversight to AI agents",
-    "summary": "An early assessment of Google DeepMind\u2019s built-in security oversight agent."
-  },
-  {
-    "source": "GOOGLE DEEPMIND",
-    "date": "25 DEC 2026",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "summary": ""
-  },
-  {
-    "source": "GOOGLE DEEPMIND",
-    "date": "25 DEC 2026",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
     "summary": ""
   }
 ]
